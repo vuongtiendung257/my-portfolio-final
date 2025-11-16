@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Wine Quality Predict",
+    "desc": "A machine learning project to predict wine quality using Python, scikit-learn, and data analysis techniques. Built with a dataset from UCI Machine Learning Repository, featuring data visualization and model evaluation.",
+    "image": "./assets/images/foodicious.png",
+    "category": "ml",
+    "links": {
+      "code": "https://github.com/vuongtiendung257/BTL_CSE_Machine-Learning"
+    }
+  },
+  {
+    "name": "Front-End Framework",
+    "desc": "A responsive front-end framework demo built with React.js, featuring reusable components, state management, and modern UI/UX design. Includes routing, animations, and integration with APIs for dynamic content.",
+    "image": "assets/images/projects/frontendframework.jpg",
+    "category": "frontend",
+    "links": {
+      "code": "https://github.com/vuongtiendung257/2025_CSE319_NentangWeb"
+    }
+  }
+]
